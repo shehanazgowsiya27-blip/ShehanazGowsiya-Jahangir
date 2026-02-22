@@ -1,0 +1,12 @@
+com\n26\petstore\base\BaseApiTest.class
+com\n26\petstore\model\Pet.class
+com\n26\petstore\client\PetApiClient.class
+com\n26\petstore\model\Pet$PetBuilder.class
+com\n26\petstore\model\Category$CategoryBuilder.class
+com\n26\petstore\config\ApiConfig.class
+com\n26\petstore\model\Category.class
+com\n26\petstore\tests\PetCrudTest.class
+com\n26\petstore\model\Pet$Status.class
+com\n26\petstore\model\Tag$TagBuilder.class
+com\n26\petstore\util\TestDataBuilder.class
+com\n26\petstore\model\Tag.class

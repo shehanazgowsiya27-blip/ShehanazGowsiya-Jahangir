@@ -1,0 +1,1 @@
+{"uuid":"1f82f708-752d-46f3-a5c0-77d3e138e761","name":"DELETE /pet/{id} — returns 404 for a non-existent pet","children":["05b5d4b0-ed54-442d-9450-bf530d57b0f6"],"befores":[{"name":"setUpClient","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1771771755340,"stop":1771771755345}],"afters":[],"start":1771771755334,"stop":1771771755983}

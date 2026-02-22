@@ -1,0 +1,1 @@
+{"uuid":"a9af28e5-bb80-4cf6-8e73-246b3230ba68","name":"GET /pet/{id} — retrieves an existing pet by ID","children":["a12ac846-5220-44dc-9d85-1cc783e1e6e3"],"befores":[{"name":"setUpClient","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1771771751965,"stop":1771771751992}],"afters":[],"start":1771771751955,"stop":1771771752712}

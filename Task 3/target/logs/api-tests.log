@@ -1,0 +1,32 @@
+2026-02-22 15:49:05.182 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:05.218 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: POST /pet ? creates a pet successfully and returns 200 ===
+2026-02-22 15:49:06.103 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=mink, status=available
+2026-02-22 15:49:11.718 [main] INFO  com.n26.petstore.tests.PetCrudTest ? Pet created with ID: 194443
+2026-02-22 15:49:11.969 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:11.969 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: GET /pet/{id} ? retrieves an existing pet by ID ===
+2026-02-22 15:49:11.995 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 194443
+2026-02-22 15:49:12.777 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:12.777 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: PUT /pet ? updates existing pet and changes are persisted ===
+2026-02-22 15:49:12.780 [main] INFO  c.n26.petstore.client.PetApiClient ? Updating pet: id=194443, name=jellyfish-updated, status=sold
+2026-02-22 15:49:13.418 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 194443
+2026-02-22 15:49:14.098 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:14.100 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: DELETE /pet/{id} ? deletes pet and subsequent GET returns 404 ===
+2026-02-22 15:49:14.102 [main] INFO  c.n26.petstore.client.PetApiClient ? Deleting pet by ID: 194443
+2026-02-22 15:49:14.695 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 194443
+2026-02-22 15:49:15.344 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:15.344 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: DELETE /pet/{id} ? returns 404 for a non-existent pet ===
+2026-02-22 15:49:15.345 [main] INFO  c.n26.petstore.client.PetApiClient ? Deleting pet by ID: 987654321
+2026-02-22 15:49:15.995 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:15.995 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: POST /pet ? accepts all valid status values (available, pending, sold) ===
+2026-02-22 15:49:15.998 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=mole, status=available
+2026-02-22 15:49:16.645 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=sheep, status=pending
+2026-02-22 15:49:17.248 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=bear, status=sold
+2026-02-22 15:49:17.882 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:17.884 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: GET /pet/findByStatus ? returns only pets with the requested status ===
+2026-02-22 15:49:17.885 [main] INFO  c.n26.petstore.client.PetApiClient ? Finding pets by status: available
+2026-02-22 15:49:19.615 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:19.624 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: POST /pet ? response Content-Type header is application/json ===
+2026-02-22 15:49:19.630 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=rabbit, status=available
+2026-02-22 15:49:20.230 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+2026-02-22 15:49:20.233 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: GET /pet/{id} ? returns 404 for a non-existent pet ID ===
+2026-02-22 15:49:20.236 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 999888777

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.n26.petstore.tests.PetCrudTest" time="18.583" tests="9" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\new\N26\ShehanazGowsiya-Jahangir\Task 3\target\test-classes;E:\new\N26\ShehanazGowsiya-Jahangir\Task 3\target\classes;C:\Users\aashi\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\aashi\.m2\repository\org\apache\groovy\groovy\4.0.16\groovy-4.0.16.jar;C:\Users\aashi\.m2\repository\org\apache\groovy\groovy-xml\4.0.16\groovy-xml-4.0.16.jar;C:\Users\aashi\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\aashi\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\aashi\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\aashi\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\aashi\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\aashi\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\aashi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\aashi\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\aashi\.m2\repository\org\apache\groovy\groovy-json\4.0.16\groovy-json-4.0.16.jar;C:\Users\aashi\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\aashi\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\aashi\.m2\repository\io\rest-assured\json-schema-validator\5.4.0\json-schema-validator-5.4.0.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\json-schema-validator\2.2.14\json-schema-validator-2.2.14.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\jackson-coreutils-equivalence\1.0\jackson-coreutils-equivalence-1.0.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\jackson-coreutils\2.0\jackson-coreutils-2.0.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\msg-simple\1.2\msg-simple-1.2.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\btf\1.3\btf-1.3.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\json-schema-core\1.2.14\json-schema-core-1.2.14.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\uri-template\0.10\uri-template-0.10.jar;C:\Users\aashi\.m2\repository\org\mozilla\rhino\1.7.7.2\rhino-1.7.7.2.jar;C:\Users\aashi\.m2\repository\com\sun\mail\mailapi\1.6.2\mailapi-1.6.2.jar;C:\Users\aashi\.m2\repository\joda-time\joda-time\2.10.5\joda-time-2.10.5.jar;C:\Users\aashi\.m2\repository\com\googlecode\libphonenumber\libphonenumber\8.11.1\libphonenumber-8.11.1.jar;C:\Users\aashi\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\aashi\.m2\repository\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\aashi\.m2\repository\com\google\guava\guava\32.0.1-jre\guava-32.0.1-jre.jar;C:\Users\aashi\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\aashi\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\aashi\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\aashi\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\aashi\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\aashi\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\aashi\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\aashi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\aashi\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-junit5\2.26.0\allure-junit5-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-junit-platform\2.26.0\allure-junit-platform-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-java-commons\2.26.0\allure-java-commons-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-model\2.26.0\allure-model-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-test-filter\2.26.0\allure-test-filter-2.26.0.jar;C:\Users\aashi\.m2\repository\org\junit\platform\junit-platform-launcher\1.9.2\junit-platform-launcher-1.9.2.jar;C:\Users\aashi\.m2\repository\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;C:\Users\aashi\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;C:\Users\aashi\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.0\jackson-databind-2.17.0.jar;C:\Users\aashi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.0\jackson-annotations-2.17.0.jar;C:\Users\aashi\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.0\jackson-core-2.17.0.jar;C:\Users\aashi\.m2\repository\org\aeonbits\owner\owner\1.0.12\owner-1.0.12.jar;C:\Users\aashi\.m2\repository\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar;C:\Users\aashi\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\aashi\.m2\repository\ch\qos\logback\logback-classic\1.5.3\logback-classic-1.5.3.jar;C:\Users\aashi\.m2\repository\ch\qos\logback\logback-core\1.5.3\logback-core-1.5.3.jar;C:\Users\aashi\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\aashi\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\aashi\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\aashi\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\aashi\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Europe/Berlin"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Users\aashi\.jdks\ms-17.0.18\bin"/>
+    <property name="sun.java.command" value="C:\Users\aashi\AppData\Local\Temp\surefire17848145686886433631\surefirebooter-20260222154856065_3.jar C:\Users\aashi\AppData\Local\Temp\surefire17848145686886433631 2026-02-22T15-48-55_117-jvmRun1 surefire-20260222154856065_1tmp surefire_0-20260222154856065_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\new\N26\ShehanazGowsiya-Jahangir\Task 3\target\test-classes;E:\new\N26\ShehanazGowsiya-Jahangir\Task 3\target\classes;C:\Users\aashi\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\aashi\.m2\repository\org\apache\groovy\groovy\4.0.16\groovy-4.0.16.jar;C:\Users\aashi\.m2\repository\org\apache\groovy\groovy-xml\4.0.16\groovy-xml-4.0.16.jar;C:\Users\aashi\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\aashi\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\aashi\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\aashi\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\aashi\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\aashi\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\aashi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\aashi\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\aashi\.m2\repository\org\apache\groovy\groovy-json\4.0.16\groovy-json-4.0.16.jar;C:\Users\aashi\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\aashi\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\aashi\.m2\repository\io\rest-assured\json-schema-validator\5.4.0\json-schema-validator-5.4.0.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\json-schema-validator\2.2.14\json-schema-validator-2.2.14.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\jackson-coreutils-equivalence\1.0\jackson-coreutils-equivalence-1.0.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\jackson-coreutils\2.0\jackson-coreutils-2.0.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\msg-simple\1.2\msg-simple-1.2.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\btf\1.3\btf-1.3.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\json-schema-core\1.2.14\json-schema-core-1.2.14.jar;C:\Users\aashi\.m2\repository\com\github\java-json-tools\uri-template\0.10\uri-template-0.10.jar;C:\Users\aashi\.m2\repository\org\mozilla\rhino\1.7.7.2\rhino-1.7.7.2.jar;C:\Users\aashi\.m2\repository\com\sun\mail\mailapi\1.6.2\mailapi-1.6.2.jar;C:\Users\aashi\.m2\repository\joda-time\joda-time\2.10.5\joda-time-2.10.5.jar;C:\Users\aashi\.m2\repository\com\googlecode\libphonenumber\libphonenumber\8.11.1\libphonenumber-8.11.1.jar;C:\Users\aashi\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\aashi\.m2\repository\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\aashi\.m2\repository\com\google\guava\guava\32.0.1-jre\guava-32.0.1-jre.jar;C:\Users\aashi\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\aashi\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\aashi\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\aashi\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\aashi\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\aashi\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\aashi\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\aashi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\aashi\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\aashi\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-junit5\2.26.0\allure-junit5-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-junit-platform\2.26.0\allure-junit-platform-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-java-commons\2.26.0\allure-java-commons-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-model\2.26.0\allure-model-2.26.0.jar;C:\Users\aashi\.m2\repository\io\qameta\allure\allure-test-filter\2.26.0\allure-test-filter-2.26.0.jar;C:\Users\aashi\.m2\repository\org\junit\platform\junit-platform-launcher\1.9.2\junit-platform-launcher-1.9.2.jar;C:\Users\aashi\.m2\repository\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;C:\Users\aashi\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;C:\Users\aashi\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.0\jackson-databind-2.17.0.jar;C:\Users\aashi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.0\jackson-annotations-2.17.0.jar;C:\Users\aashi\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.0\jackson-core-2.17.0.jar;C:\Users\aashi\.m2\repository\org\aeonbits\owner\owner\1.0.12\owner-1.0.12.jar;C:\Users\aashi\.m2\repository\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar;C:\Users\aashi\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\aashi\.m2\repository\ch\qos\logback\logback-classic\1.5.3\logback-classic-1.5.3.jar;C:\Users\aashi\.m2\repository\ch\qos\logback\logback-core\1.5.3\logback-core-1.5.3.jar;C:\Users\aashi\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\aashi\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\aashi\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\aashi\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\aashi\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="allure.results.directory" value="E:\new\N26\ShehanazGowsiya-Jahangir\Task 3\target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\aashi"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Users\aashi\.jdks\ms-17.0.18"/>
+    <property name="file.separator" value="\"/>
+    <property name="style.color" value="always"/>
+    <property name="basedir" value="E:\new\N26\ShehanazGowsiya-Jahangir\Task 3"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\aashi\AppData\Local\Temp\surefire17848145686886433631\surefirebooter-20260222154856065_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.18+8-LTS"/>
+    <property name="user.name" value="aashi"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="IBM437"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-13106358"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\plugins\maven\lib\maven-event-listener.jar"/>
+    <property name="localRepository" value="C:\Users\aashi\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\aashi\AppData\Local\Temp\"/>
+    <property name="idea.version" value="2025.3.3"/>
+    <property name="java.version" value="17.0.18"/>
+    <property name="user.dir" value="E:\new\N26\ShehanazGowsiya-Jahangir\Task 3"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="jansi.passthrough" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\aashi\.jdks\ms-17.0.18\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\aashi\AppData\Local\Programs\Python\Launcher\;C:\Users\aashi\AppData\Local\Microsoft\WindowsApps;C:\Users\aashi\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\aashi\AppData\Local\GitHubDesktop\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\bin;."/>
+    <property name="junit.jupiter.extensions.autodetection.enabled" value="true"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="17.0.18+8-LTS"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="maven.repo.local" value="C:\Users\aashi\.m2\repository"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="createPet_validPayload_returns200AndMatchesRequest" classname="com.n26.petstore.tests.PetCrudTest" time="7.639">
+    <system-out><![CDATA[15:49:05.182 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:05.218 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: POST /pet ? creates a pet successfully and returns 200 ===
+15:49:06.103 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=mink, status=available
+15:49:11.718 [main] INFO  com.n26.petstore.tests.PetCrudTest ? Pet created with ID: 194443
+]]></system-out>
+  </testcase>
+  <testcase name="getPetById_existingPet_returns200WithCorrectData" classname="com.n26.petstore.tests.PetCrudTest" time="0.76">
+    <system-out><![CDATA[15:49:11.969 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:11.969 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: GET /pet/{id} ? retrieves an existing pet by ID ===
+15:49:11.995 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 194443
+]]></system-out>
+  </testcase>
+  <testcase name="updatePet_existingPet_returns200AndChangesArePersisted" classname="com.n26.petstore.tests.PetCrudTest" time="1.318">
+    <system-out><![CDATA[15:49:12.777 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:12.777 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: PUT /pet ? updates existing pet and changes are persisted ===
+15:49:12.780 [main] INFO  c.n26.petstore.client.PetApiClient ? Updating pet: id=194443, name=jellyfish-updated, status=sold
+15:49:13.418 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 194443
+]]></system-out>
+  </testcase>
+  <testcase name="deletePet_existingPet_returns200AndSubsequentGetReturns404" classname="com.n26.petstore.tests.PetCrudTest" time="1.236">
+    <system-out><![CDATA[15:49:14.098 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:14.100 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: DELETE /pet/{id} ? deletes pet and subsequent GET returns 404 ===
+15:49:14.102 [main] INFO  c.n26.petstore.client.PetApiClient ? Deleting pet by ID: 194443
+15:49:14.695 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 194443
+]]></system-out>
+  </testcase>
+  <testcase name="deletePet_nonExistentId_returns404" classname="com.n26.petstore.tests.PetCrudTest" time="0.648">
+    <system-out><![CDATA[15:49:15.344 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:15.344 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: DELETE /pet/{id} ? returns 404 for a non-existent pet ===
+15:49:15.345 [main] INFO  c.n26.petstore.client.PetApiClient ? Deleting pet by ID: 987654321
+]]></system-out>
+  </testcase>
+  <testcase name="createPet_allValidStatuses_return200" classname="com.n26.petstore.tests.PetCrudTest" time="1.882">
+    <system-out><![CDATA[15:49:15.995 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:15.995 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: POST /pet ? accepts all valid status values (available, pending, sold) ===
+15:49:15.998 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=mole, status=available
+15:49:16.645 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=sheep, status=pending
+15:49:17.248 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=bear, status=sold
+]]></system-out>
+  </testcase>
+  <testcase name="findPetByStatus_availableStatus_returns200WithOnlyAvailablePets" classname="com.n26.petstore.tests.PetCrudTest" time="1.731">
+    <system-out><![CDATA[15:49:17.882 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:17.884 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: GET /pet/findByStatus ? returns only pets with the requested status ===
+15:49:17.885 [main] INFO  c.n26.petstore.client.PetApiClient ? Finding pets by status: available
+]]></system-out>
+  </testcase>
+  <testcase name="createPet_responseHeaders_contentTypeIsJson" classname="com.n26.petstore.tests.PetCrudTest" time="0.605">
+    <system-out><![CDATA[15:49:19.615 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:19.624 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: POST /pet ? response Content-Type header is application/json ===
+15:49:19.630 [main] INFO  c.n26.petstore.client.PetApiClient ? Creating pet: name=rabbit, status=available
+]]></system-out>
+  </testcase>
+  <testcase name="getPetById_nonExistentId_returns404" classname="com.n26.petstore.tests.PetCrudTest" time="0.635">
+    <system-out><![CDATA[15:49:20.230 [main] INFO  c.n26.petstore.client.PetApiClient ? PetApiClient initialised ? base URI: https://petstore.swagger.io/v2
+15:49:20.233 [main] INFO  com.n26.petstore.base.BaseApiTest ? === Starting: GET /pet/{id} ? returns 404 for a non-existent pet ID ===
+15:49:20.236 [main] INFO  c.n26.petstore.client.PetApiClient ? Getting pet by ID: 999888777
+]]></system-out>
+  </testcase>
+</testsuite>

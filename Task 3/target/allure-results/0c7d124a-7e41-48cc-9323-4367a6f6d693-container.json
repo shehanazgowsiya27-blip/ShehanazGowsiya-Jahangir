@@ -1,0 +1,1 @@
+{"uuid":"0c7d124a-7e41-48cc-9323-4367a6f6d693","name":"POST /pet — creates a pet successfully and returns 200","children":["ab465e9a-9bc2-4d48-8251-d337e6ba7d0c"],"befores":[{"name":"setUpClient","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1771771744334,"stop":1771771745222}],"afters":[],"start":1771771744205,"stop":1771771751927}
