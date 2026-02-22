@@ -1,0 +1,12 @@
+com\n26\monefy\pages\AddTransactionPage.class
+com\n26\monefy\base\BaseTest.class
+com\n26\monefy\driver\DriverManager.class
+com\n26\monefy\pages\TransferPage.class
+com\n26\monefy\pages\OnboardingPage.class
+com\n26\monefy\utils\CurrencyParser.class
+com\n26\monefy\config\AppConfig.class
+com\n26\monefy\tests\TransferTest.class
+com\n26\monefy\pages\BasePage.class
+com\n26\monefy\pages\HomePage.class
+com\n26\monefy\tests\AddExpenseTest.class
+com\n26\monefy\tests\AddIncomeTest.class
